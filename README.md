@@ -1,3 +1,46 @@
+# Trabajo Práctico Integrador – Programación II
+
+## Integrantes
+- Leonel Ignacio Ahunchaín
+
+## Creación de la base de datos
+
+1. Abrir una terminal de MySQL
+2. Ejecutar el archivo "database/instituto.sql", que contiene la estructura y los datos necesarios para la base de datos
+3. Verificar que se haya creado correctamente la base de datos "instituto"
+
+## Configuración de la conexión
+
+Crear un archivo llamado "config.properties" en la carpeta raíz del proyecto y configurar las credenciales de MySQL:
+
+## Properties
+db.url=jdbc:mysql://localhost:3306/instituto
+db.user=root
+db.password=TU_CONTRASEÑA
+
+
+Reemplazar "TU_CONTRASEÑA" por la contraseña que corresponde a tu usuario de MySQL.
+
+## Ejecución del programa
+
+1. Abrir la carpeta del proyecto desde Visual Studio Code
+2. Verificar que las dependencias JDBC estén disponibles en la carpeta ".vscode"
+3. Configurar las credenciales de conexión en "config.properties"
+4. Ejecutar la clase "VentanaPrincipal.java"
+
+## Estructura del proyecto
+
+- "src/": contiene las clases Java del sistema
+- "database/": contiene el script SQL para crear la base de datos
+- "lib/": contiene las dependencias necesarias
+- ".gitignore": excluye archivos compilados y configuraciones privadas
+- "README.md": documentación del proyecto
+
+
+====================================================================
+PREGUNTAS PARA EL README
+====================================================================
+
 1-  Si dos personas intentan inscribirse al mismo tiempo en el último lugar disponible, ambas podrían consultar que    todavía hay cupo,y podrían intentar ocupar ese mismo lugar, quedando asi los 2 inscriptos al curso que le quedaba solo un ultimo cupo.
 
 2- 
